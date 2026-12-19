@@ -1,0 +1,17 @@
+﻿# Python / build
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# Local runtime/build outputs (large)
+bin/
+models/
+Orato-Setup.exe
+payload/
+
+# Local app data
+app.log
+history.json
+orato-history-*.txt

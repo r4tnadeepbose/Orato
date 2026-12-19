@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "model_path": "models\\ggml-base.en.bin",
+  "whisper_cli_path": "bin\\whisper-cli.exe",
+  "language": "en",
+  "double_tap_window_ms": 400,
+  "paste_after_transcribe": true,
+  "start_with_windows": false,
+  "threads": 0,
+  "llm_cleanup_enabled": false,
+  "llm_model": "deepseek-coder:latest",
+  "llm_endpoint": "http://127.0.0.1:11434/api/generate",
+  "llm_prompt": "Rewrite the dictated text below. Fix grammar, punctuation, capitalization, and remove filler words. Keep the original meaning. Return ONLY the corrected text. Do not ask questions. Do not add explanations.",
+  "preferred_input_device_name": "Headset (BLAUPUNKT BH)",
+  "force_preferred_input_device": false,
+  "input_device_name": "Headset (BLAUPUNKT BH)",
+  "input_device_id": 0
+}
